@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ReinQQ/ReinQQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3>⚡ ReinQQ / systems & desktop dev</h3>
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,tauri,electron,ts,svelte,cs,py" alt="Languages & Frameworks" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=git,githubactions,nginx,docker,linux" alt="Infra & DevOps" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio" alt="Editors" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
